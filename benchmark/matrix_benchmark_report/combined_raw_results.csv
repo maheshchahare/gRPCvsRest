@@ -1,0 +1,481 @@
+scenario_label,short_label,benchmark_mode,benchmark_mode_label,profile_key,req_kb,resp_kb,workers,requests,protocol,repeat,total_time,avg_latency,throughput,p95_latency,success_rate,error_rate
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,10,1000,REST,1,3.774018900003284,0.0375526496007805,264.9695262520094,0.0238903300079982,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,10,1000,gRPC,1,1.403629499982344,0.013960065499501,712.4387169210812,0.0158758600155124,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,10,1000,gRPC,2,1.3849835000000894,0.01377611709974,722.0302624543436,0.0153653000001213,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,10,1000,REST,2,3.761458699998912,0.0374534250000433,265.85430806412666,0.0236383200142881,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,10,1000,REST,3,3.7385418999765534,0.0372277987003035,267.4839621314052,0.023050490010064,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,10,1000,gRPC,3,1.4267862999986392,0.0141914392996695,700.8758074008376,0.0160967750052805,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,50,1000,REST,1,3.683278299984522,0.180135630699573,271.4972691594339,0.2852053700057765,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,50,1000,gRPC,1,1.5061506000056395,0.0740420387001941,663.944229744526,0.0836057199951028,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,50,1000,gRPC,2,1.4257118999958038,0.0701111255995929,701.4039793053163,0.079380760002823,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,50,1000,REST,2,3.71224500000244,0.1818769222003757,269.3787721444416,0.2756907450019819,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,50,1000,REST,3,3.667465399979847,0.179786906799447,272.6678757502376,0.2930061349950015,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,50,1000,gRPC,3,1.506666100001894,0.0740086090000986,663.7170637865569,0.0819975949954823,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,100,1000,REST,1,3.648076399986168,0.3501281165002728,274.1170661896752,2.0937885100007407,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,100,1000,gRPC,1,1.5057913000055123,0.1435370859997347,664.1026548608291,0.1643497699988074,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,100,1000,gRPC,2,1.4432428000145592,0.1395387991997704,692.8841079199648,0.1594691899983445,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,100,1000,REST,2,3.66805460001342,0.3495213600998395,272.62407707789885,2.0955955749872373,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,100,1000,REST,3,3.654781999997794,0.350443142099597,273.6141307472247,2.1154106650108586,100.0,0.0
+Typical chat turn,"Typical
+Chat",concurrency,"Fixed requests, vary workers",business,2,4,100,1000,gRPC,3,1.527720700018108,0.1476415446005412,654.5699092695066,0.1724403000029269,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,10,1000,REST,1,3.877392299997154,0.0386082734004303,257.90529372040425,0.0247236250084824,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,10,1000,gRPC,1,1.5981501000060234,0.0158821799003344,625.7234536331919,0.0178082200145581,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,10,1000,gRPC,2,1.5109727999952156,0.0150239249998121,661.8252823632341,0.0171222199875046,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,10,1000,REST,2,3.841040400002385,0.0382418015996518,260.346129137142,0.0246139999988372,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,10,1000,REST,3,3.894744199991692,0.0388085873004747,256.7562716961317,0.0254771699896082,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,10,1000,gRPC,3,1.4880662999930792,0.0148004782002535,672.0130682380556,0.0167208199927699,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,50,1000,REST,1,3.8421562000003178,0.188233819200308,260.2705220573587,0.3024811300098995,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,50,1000,gRPC,1,1.5227956000017002,0.0747114335005462,656.6869512880675,0.0861993600075942,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,50,1000,gRPC,2,1.4797199000022374,0.0727380067003541,675.8035760676652,0.0803589099887176,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,50,1000,REST,2,3.844952999992529,0.1591600136999914,260.08120255356647,0.2727083600052602,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,50,1000,REST,3,3.835377599985805,0.1513242279998667,260.7305210323232,0.2990539750156217,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,50,1000,gRPC,3,1.5567581000213977,0.0730973492001066,642.3605568432597,0.082778199994936,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,100,1000,REST,1,3.80496249999851,0.3660216965997242,262.81467951402715,2.098402235022513,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,100,1000,gRPC,1,1.5121673999819905,0.1460642187997873,661.3024457556153,0.1687038350180955,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,100,1000,gRPC,2,1.5329243000014685,0.1481198412002413,652.3479339449717,0.1685266650049015,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,100,1000,REST,2,3.818576199992094,0.3672444619002926,261.8777124316834,2.110516634982196,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,100,1000,REST,3,3.8805776000081096,0.3737559151003952,257.6935969526573,2.128915005009912,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",concurrency,"Fixed requests, vary workers",business,25,25,100,1000,gRPC,3,1.5850065000122413,0.1516881938999286,630.9122391562917,0.1867562900035409,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,10,1000,REST,1,4.197780399990734,0.0417809859007247,238.2211322922484,0.0297656049791839,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,10,1000,gRPC,1,1.5850759999884758,0.0157646879009553,630.8845758861219,0.0179939849840593,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,10,1000,gRPC,2,1.582305100018857,0.0157305642996798,631.989367908934,0.017670180001005,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,10,1000,REST,2,4.202508199989097,0.0418371213997306,237.9531347500034,0.0300005350029095,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,10,1000,REST,3,4.224388300004648,0.0420563049001502,236.7206632020309,0.0292162549783824,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,10,1000,gRPC,3,1.590857300005155,0.0158182292000565,628.5918919294394,0.0173433650124934,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,50,1000,REST,1,4.195290100004058,0.2059521326998656,238.3625389812811,0.3009357050016747,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,50,1000,gRPC,1,1.6682412000081968,0.0817221206005488,599.433702989164,0.0961381800007075,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,50,1000,gRPC,2,1.855285199999344,0.0907434241999581,539.00068841187,0.123136919994431,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,50,1000,REST,2,4.154296299995622,0.2039487185995385,240.71465485046264,0.3172677850218953,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,50,1000,REST,3,4.357320099981735,0.2115145833002752,229.4988610095898,0.3212586249937068,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,50,1000,gRPC,3,1.619136100023752,0.0789917032997764,617.6133062472824,0.0903255150216864,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,100,1000,REST,1,4.176219000015408,0.3959461274003842,239.4510441134219,2.1529261900010166,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,100,1000,gRPC,1,1.7150614999991376,0.165381153499824,583.0694701038434,0.1921944699788582,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,100,1000,gRPC,2,1.6693931999907363,0.1610760114998556,599.0200511212992,0.1917840999754844,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,100,1000,REST,2,4.214921699982369,0.4060515943998179,237.25233140254608,2.1470376800119992,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,100,1000,REST,3,4.171880400012014,0.4024520377003937,239.7000642676909,2.143608215005952,100.0,0.0
+Document summary,"Document
+Summary",concurrency,"Fixed requests, vary workers",business,100,50,100,1000,gRPC,3,1.6644985000020824,0.1603802141001215,600.7815567263947,0.1915674599920748,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,10,1000,REST,1,4.367118800000753,0.0434977705003111,228.98392413776963,0.0309916099984548,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,10,1000,gRPC,1,1.6649906000238843,0.0165586179991951,600.6039913892937,0.0187090899955364,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,10,1000,gRPC,2,1.670211599994218,0.016614458700089,598.7265326162636,0.0189229199881083,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,10,1000,REST,2,4.351417800004128,0.043354003600165,229.8101552094242,0.0318163800038746,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,10,1000,REST,3,4.344776000012644,0.0432745586001547,230.1614628687624,0.0314162150170886,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,10,1000,gRPC,3,1.6472419000056109,0.016386205800547,607.0753785443376,0.0188372400196385,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,50,1000,REST,1,4.399791700008791,0.2008499291998741,227.2834870791729,0.3017650699911501,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,50,1000,gRPC,1,1.6929332000145223,0.0831744833001575,590.6907608589764,0.0933908799954224,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,50,1000,gRPC,2,1.6916047999984585,0.0831683336996357,591.1546242957642,0.0949026350164784,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,50,1000,REST,2,4.352573900017887,0.2138635920000961,229.7491146550988,0.3118949599810635,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,50,1000,REST,3,4.380213800002821,0.2153055949997797,228.29935835537435,0.293001595009908,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,50,1000,gRPC,3,1.6966549000062514,0.0832614202997647,589.3950502228329,0.093348509997304,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,100,1000,REST,1,4.460153399995761,0.418807867600146,224.2075351042748,2.187624215014511,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,100,1000,gRPC,1,1.7853830000094604,0.1722401208998053,560.1039104745039,0.21759695000801,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,100,1000,gRPC,2,1.7019910000090022,0.1640680199999769,587.54717269052,0.1881373900047037,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,100,1000,REST,2,4.380461299995659,0.4237286536996544,228.2864592368368,2.156606084981467,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,100,1000,REST,3,4.366064000001643,0.4223412340996729,229.03924450022348,2.160536835003586,100.0,0.0
+Large context response,"Large Context
+Response",concurrency,"Fixed requests, vary workers",business,100,100,100,1000,gRPC,3,1.7633155999938026,0.1700307039998588,567.1134537705642,0.2169861099915578,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,100,REST,1,2.215301299991552,1.069888956999057,45.1405865199381,2.1047977399779483,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,100,gRPC,1,0.1624175000179093,0.0682009460002882,615.6972000490912,0.0965225850159186,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,100,gRPC,2,0.1654875000240281,0.0700274570003966,604.2752472874411,0.0986352399922907,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,100,REST,2,2.225525299989385,1.07288537499815,44.93321194797333,2.1228246750091784,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,100,REST,3,2.198257200012449,1.0651853889983611,45.49058226645803,2.126520015005372,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,100,gRPC,3,0.1654643999936524,0.0695201469986932,604.3596084948556,0.0996066600186168,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,500,REST,1,2.878049600025406,0.2804044907997595,173.728764089259,2.087680004991125,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,500,gRPC,1,0.7874403999885544,0.0760508108001668,634.9686909730153,0.0880950300153926,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,500,gRPC,2,0.7528528000111692,0.0727539242004277,664.1404534758749,0.0833149699843488,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,500,REST,2,2.878549599990947,0.2774882089996244,173.69858765038214,2.078435395009001,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,500,REST,3,2.987780399998883,0.2896126528000459,167.34830980221537,2.0812027199950536,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,500,gRPC,3,0.82116049999604,0.0790819358000299,608.8943635287026,0.088788084994303,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,1000,REST,1,4.2028861999860965,0.2055057028998853,237.93173367466105,0.3201754299966611,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,1000,gRPC,1,1.9461963000067044,0.0952941237005288,513.8227834451002,0.1141186349879717,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,1000,gRPC,2,1.933800099999644,0.0950348049998283,517.1165313313327,0.1163139650001539,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,1000,REST,2,4.15264010001556,0.2026798317001084,240.8106592228527,0.3251850699975971,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,1000,REST,3,4.091851300006965,0.1999891107011062,244.3881575066762,0.2975522500025441,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,1000,gRPC,3,1.8417324000038209,0.0906911609002272,542.9670455913821,0.1199184049939503,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,5000,REST,1,11.37377090001246,0.1129311613802623,439.607940405633,0.1530963700221036,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,5000,gRPC,1,7.568494800012559,0.0754010509798827,660.6333401975388,0.0842146949784364,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,5000,gRPC,2,7.501294899993809,0.0747413549599004,666.5515843143464,0.0828678999954718,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,5000,REST,2,10.38450549999834,0.1030158750001224,481.4865763228494,0.125391500009573,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,5000,REST,3,10.474144700012404,0.1038541365399607,477.365946643269,0.1251210249960423,100.0,0.0
+Typical chat turn,"Typical
+Chat",requests,"Fixed workers, vary requests",business,2,4,50,5000,gRPC,3,7.368152300012298,0.0734210786598792,678.5961793965164,0.0795644450132385,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,100,REST,1,2.223899199976586,1.0757113019993991,44.96606680781793,2.1174034850046155,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,100,gRPC,1,0.1806885999976657,0.0768700459986575,553.4383464219208,0.1117118949929135,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,100,gRPC,2,0.1639136000012513,0.06891108300013,610.0775042414821,0.1014070550139877,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,100,REST,2,2.2275160000135656,1.0734648080001352,44.89305576228902,2.112248195006396,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,100,REST,3,2.236258999997517,1.0813036939979066,44.717539426386224,2.1437932099870523,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,100,gRPC,3,0.1821538000076543,0.0770529409998562,548.9866255647582,0.1127368099769228,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,500,REST,1,2.947766600002069,0.2875871855999576,169.61994209434664,2.087011425018136,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,500,gRPC,1,0.7832258999987971,0.0754293026002124,638.3854262234789,0.0865962249969015,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,500,gRPC,2,0.7841677000105847,0.075535896999645,637.6187134375097,0.0949445849983021,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,500,REST,2,2.958821700012777,0.2882975048005464,168.98618798079008,2.078338795005402,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,500,REST,3,2.9480199000099674,0.2872619340004748,169.60536799575522,2.074971165007446,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,500,gRPC,3,0.8145814000163227,0.0784744725992786,613.8121984984937,0.0915367099863942,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,1000,REST,1,3.85481499999878,0.1885920345004706,259.41582151162027,0.2788421250122223,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,1000,gRPC,1,1.5809087000088766,0.0776325233001262,632.5475974636519,0.0877203100084443,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,1000,gRPC,2,1.5782507999974769,0.0775215306001191,633.6128579827736,0.0912975250132148,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,1000,REST,2,3.8811931000091136,0.1902846666999976,257.652730547638,0.3001219699987886,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,1000,REST,3,3.861748200026341,0.1893459373997466,258.9500786180671,0.2744394550244645,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,1000,gRPC,3,1.5883630000171252,0.0779924995995243,629.5790068071457,0.087762479999219,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,5000,REST,1,11.18936499999836,0.1111047516599355,446.8528821788129,0.136365375011519,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,5000,gRPC,1,7.676227399992058,0.0764586869198596,651.3616311060787,0.0833508900075685,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,5000,gRPC,2,7.519180800009053,0.0748451020001142,664.9660558759247,0.0812053750225459,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,5000,REST,2,11.369550899980824,0.0556938204598904,439.7711082861183,0.092311915018945,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,5000,REST,3,11.353438999998616,0.0651975480601308,440.39519655679743,0.1110899600025732,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",requests,"Fixed workers, vary requests",business,25,25,50,5000,gRPC,3,7.9324207000026945,0.0790244583998981,630.3246120063075,0.0864681700186338,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,100,REST,1,2.235262600006536,1.0769351960011408,44.73747290350029,2.120662329987681,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,100,gRPC,1,0.2014945999835617,0.0841795789988827,496.2912157852277,0.1200254850031342,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,100,gRPC,2,0.1837618999998085,0.0760940469993511,544.1824447837348,0.1068986099940957,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,100,REST,2,2.226355799997691,1.0755167730001267,44.91645046137895,2.124341529996309,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,100,REST,3,2.258375799981877,1.089429480000108,44.27961015204045,2.1420529199924205,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,100,gRPC,3,0.1972329000127501,0.0825599299985333,507.01480327843615,0.1218766949968994,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,500,REST,1,3.1280881999991834,0.3051833317994024,159.84204025964823,2.099921545005054,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,500,gRPC,1,0.8856554999947548,0.0854333866001106,564.5535990043095,0.1040975050127599,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,500,gRPC,2,0.8524655999790411,0.0820564116000896,586.5339317062097,0.0978075999824795,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,500,REST,2,3.1491605000046548,0.3070191225991002,158.7724728540387,2.1090719550134964,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,500,REST,3,3.111049600003753,0.3017225652005872,160.71746332793822,2.100209060011548,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,500,gRPC,3,0.8558780000021216,0.082245676800434,584.1954110267592,0.0959960049993242,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,1000,REST,1,4.214715199981583,0.2066741728998895,237.2639555821873,0.2926265399800361,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,1000,gRPC,1,1.692319599998882,0.082980485199514,590.9049330874975,0.0954365649886312,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,1000,gRPC,2,1.6924942999903578,0.0829728528002451,590.8439396254965,0.0948503250067005,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,1000,REST,2,4.23582780000288,0.2078134203002846,236.0813628918815,0.299567595016477,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,1000,REST,3,4.301169899990782,0.2107951636000652,232.49488470616868,0.3282984700024018,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,1000,gRPC,3,1.713391800003592,0.0839578737001284,583.6376711957555,0.0952803349908208,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,5000,REST,1,13.261413200001698,0.0920845169000385,377.03372367579647,0.1528089849933167,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,5000,gRPC,1,8.273186700011138,0.0822362642200198,604.3620410492209,0.0903216999940923,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,5000,gRPC,2,8.216758599999594,0.0818134639401512,608.5124613494484,0.0890199500106973,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,5000,REST,2,13.085638599994128,0.1299744614197872,382.09827986555,0.1569878700014669,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,5000,REST,3,13.142495100008093,0.1306120476996933,380.4452626348647,0.1609021049996954,100.0,0.0
+Document summary,"Document
+Summary",requests,"Fixed workers, vary requests",business,100,50,50,5000,gRPC,3,8.337908399989828,0.0830070892000454,599.6707759473707,0.0912705999900936,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,100,REST,1,2.253955699998187,1.0884670279995772,44.3664442917314,2.14276177998836,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,100,gRPC,1,0.2015048999746795,0.0845050539975636,496.2658476918708,0.1256543449795572,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,100,gRPC,2,0.1893100000161212,0.0783441039992612,528.2341133140576,0.1133176149945938,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,100,REST,2,2.2611119000066537,1.09430092900031,44.22602879570256,2.154871459992137,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,100,REST,3,2.246772599988617,1.0877040179987671,44.50828713173137,2.1398985249979887,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,100,gRPC,3,0.1929115999955684,0.0805545650009298,518.3721455956885,0.1165660850077983,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,500,REST,1,3.192350700002862,0.3119496192005463,156.62439593480494,2.104524274992582,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,500,gRPC,1,0.871651000023121,0.0841552233994589,573.6240765934269,0.098224284988828,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,500,gRPC,2,0.9093653000018094,0.0877762281995965,549.8340435895291,0.1141885800068848,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,500,REST,2,32.2533046999888,0.2870775618367087,15.192241680591884,2.103671050003322,98.0,2.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,500,REST,3,3.2068988000100944,0.3118371230005868,155.91386918677512,2.1025323750029203,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,500,gRPC,3,0.9213712999771816,0.0886331319998134,542.6693885650475,0.1052351550097227,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,1000,REST,1,4.370096700004069,0.2147426172001287,228.82788840783977,0.3034779049993704,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,1000,gRPC,1,1.7571842999896037,0.0863611350996652,569.0922688109133,0.0989908000003197,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,1000,gRPC,2,1.7288952999806495,0.0849080122001178,578.4040248193122,0.0976780249882722,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,1000,REST,2,4.467397100001108,0.2195809259997622,223.84399184029377,0.3216135249952544,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,1000,REST,3,4.608283999987179,0.2265994234005047,217.00051472582464,0.37441394500048,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,1000,gRPC,3,1.785378800006583,0.0877158832000859,560.1052280873463,0.1014959050196921,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,5000,REST,1,14.746669399988605,0.1465530582598643,339.0596116573864,0.1831898549906327,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,5000,gRPC,1,8.728049199999077,0.0867011276799836,572.8656983281589,0.0954871500085573,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,5000,gRPC,2,9.307618699996963,0.0927282135399116,537.1943309196402,0.1433979250054108,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,5000,REST,2,15.577849699999206,0.1020550469597568,320.96856089196024,0.1621027499990305,100.0,0.0
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,5000,REST,3,32.490851499984274,0.133472289994024,153.4893599203583,0.1628470100025879,99.74,0.26
+Large context response,"Large Context
+Response",requests,"Fixed workers, vary requests",business,100,100,50,5000,gRPC,3,9.656196900003124,0.0961471132798702,517.8022001600218,0.1054415749880718,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,10,1000,REST,1,3.7691296999983024,0.03752727319969563,265.31323663403,0.025996500009205187,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,10,1000,gRPC,1,1.4081204000103753,0.014007889400236308,710.1665454123325,0.01568376500799786,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,10,1000,gRPC,2,1.4052085000148509,0.013976579199981643,711.6381661436232,0.015767920008511283,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,10,1000,REST,2,3.7508684000058565,0.03735754889983218,266.60492807437305,0.02273233500891365,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,10,1000,REST,3,3.7761699999973644,0.037603082399902635,264.8185860278266,0.022969914988789242,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,10,1000,gRPC,3,1.397702099988237,0.013904176300158725,715.4600397383791,0.015578590020595584,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,50,5000,REST,1,10.49975610000547,0.06795230931988336,476.2015376716603,0.10969949498685312,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,50,5000,gRPC,1,7.032352200010791,0.069880099560105,710.9996566998346,0.07561874000675743,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,50,5000,gRPC,2,7.140826000017114,0.07114199017988868,700.1991086168487,0.07689142500748858,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,50,5000,REST,2,10.741142699989723,0.10659342214007048,465.4998206107795,0.1345442500023637,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,50,5000,REST,3,10.450960900023347,0.10370822417988093,478.42490732013266,0.1273461399963708,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,50,5000,gRPC,3,7.207884300005389,0.071808195840189,693.684830650828,0.07773827502242056,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,100,10000,REST,1,32.61823490000097,0.14348648814023485,305.81053912269493,0.1924688200058881,99.75,0.25
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,100,10000,gRPC,1,14.633662300009746,0.1457518286198785,683.3559361277142,0.17472159499011466,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,100,10000,gRPC,2,16.3153372000088,0.16257795621023105,612.9202159545074,0.19110630000504897,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,100,10000,REST,2,26.97514280001633,0.06348618904020113,370.7116612555596,0.09921771502267776,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,100,10000,REST,3,22.6306616999791,0.15021555586989851,441.8783742416703,0.29048758998542323,100.0,0.0
+Typical chat turn,"Typical
+Chat",stress,Stress mode,business,2,4,100,10000,gRPC,3,17.81535689998418,0.177539238290058,561.3134811803226,0.21168232999480097,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,10,1000,REST,1,4.006122799997684,0.03989918579978985,249.6179098655134,0.026814279984682797,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,10,1000,gRPC,1,1.61401299998397,0.016055590200121515,619.5736961287993,0.01851536500180373,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,10,1000,gRPC,2,1.5903326999978162,0.015811913800251206,628.7992443350836,0.01756944999069674,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,10,1000,REST,2,3.9649569999892265,0.039483619400387394,252.20954477002329,0.02543864498147741,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,10,1000,REST,3,4.065870300022652,0.04045949720015051,245.9498031686915,0.02781097499973839,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,10,1000,gRPC,3,1.6073441000189632,0.015978917499800446,622.1443186858385,0.019227740007045212,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,50,5000,REST,1,13.244881799997529,0.1315327529799426,377.5043126470885,0.18132214500510602,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,50,5000,gRPC,1,9.28693529998418,0.09254409592024167,538.3907433928733,0.1098782100059907,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,50,5000,gRPC,2,7.841829000011785,0.07811828015997889,637.6063543329606,0.08512294999381993,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,50,5000,REST,2,13.679758599988418,0.0883935271798633,365.50352577159026,0.13700975500105417,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,50,5000,REST,3,11.809742800018284,0.11720346399997361,423.3792458200071,0.14310857501841384,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,50,5000,gRPC,3,8.968034100020304,0.08934614465999184,557.5357925979206,0.09916991999925813,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,100,10000,REST,1,21.099601699999766,0.19989180747006322,473.9425957979155,0.28429206001455876,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,100,10000,gRPC,1,15.774464800022542,0.15718836345996534,633.9359291597461,0.1711363799855462,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,100,10000,gRPC,2,15.722061400010716,0.15658436256998975,636.0489089549786,0.1696587550046388,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,100,10000,REST,2,21.91597509998246,0.1387356025199697,456.2881621456124,0.28385851000784895,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,100,10000,REST,3,21.188927200011676,0.1449228412699973,471.9446107679529,0.2675117300052079,100.0,0.0
+Long prompt answer,"Long Prompt
+Answer",stress,Stress mode,business,25,25,100,10000,gRPC,3,16.22548339999048,0.1616062830102863,616.3144575406528,0.18052024999342392,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,10,1000,REST,1,4.325357800000347,0.04305590629967628,231.1947464785271,0.03448583500139648,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,10,1000,gRPC,1,1.622400699998252,0.016140445299330168,616.3705427401982,0.01777000000292901,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,10,1000,gRPC,2,1.6133480000135023,0.016050102199689716,619.829075928833,0.018116454992559736,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,10,1000,REST,2,4.272791299998062,0.042558424299291804,234.03904609159207,0.030874624996795316,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,10,1000,REST,3,4.2164071000006516,0.04198292420021608,237.1687496683718,0.029449794981337617,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,10,1000,gRPC,3,1.5933519000245724,0.01585096589999739,627.6077494146637,0.01781014501029858,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,50,5000,REST,1,13.047719900001539,0.12965547301999758,383.2087167965194,0.15796987000358065,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,50,5000,gRPC,1,8.443023100000573,0.08408111279989826,592.2049413793101,0.0922553899945342,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,50,5000,gRPC,2,8.218450399988797,0.08185284079988488,608.387196691826,0.08922987497935538,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,50,5000,REST,2,13.082229200022994,0.12979171650020288,382.19785967296855,0.15828170500608393,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,50,5000,REST,3,13.139220799988834,0.13054493249985388,380.5400697737151,0.1594928249862278,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,50,5000,gRPC,3,8.352903699997114,0.0831859909201623,598.5942349606793,0.0926545650101616,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,100,10000,REST,1,24.989514599990798,0.2482019938703772,400.1678367935839,0.3318900799800755,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,100,10000,gRPC,1,17.210914700001013,0.1713645230799215,581.026643517059,0.18482952000777003,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,100,10000,gRPC,2,17.828381700004684,0.1776005450700206,560.9034049342445,0.2045786550050252,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,100,10000,REST,2,24.526387999998406,0.1038527260299219,407.7241214646303,0.2717535950025192,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,100,10000,REST,3,24.83935290001682,0.24673058904997014,402.5869772152248,0.32829926500562573,100.0,0.0
+Document summary,"Document
+Summary",stress,Stress mode,business,100,50,100,10000,gRPC,3,17.092677000007825,0.17026088505999942,585.0458649628389,0.18392263001005626,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,10,1000,REST,1,4.3770072000043,0.043614663399697745,228.46661070126126,0.031298590013466306,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,10,1000,gRPC,1,1.7226249999948777,0.017140667599916923,580.50939699759,0.019819940005254465,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,10,1000,gRPC,2,1.7234674000064842,0.017152014599414542,580.225654396618,0.020007129984151106,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,10,1000,REST,2,4.404733300005319,0.04386819110045326,227.02850136211256,0.03226532000408042,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,10,1000,REST,3,4.445101899997098,0.04428089440046461,224.96672123549132,0.032613435022358306,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,10,1000,gRPC,3,1.7173249000043143,0.01708430399990175,582.3009961583203,0.019597609995980744,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,50,5000,REST,1,32.36671810000553,0.10762895490260896,154.0780249820617,0.12171677999722305,99.74,0.26
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,50,5000,gRPC,1,8.454782899993006,0.08417631028011092,591.3812405525085,0.09194464501051698,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,50,5000,gRPC,2,8.262925000017276,0.08227302042002557,605.1125963250963,0.08998205500392942,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,50,5000,REST,2,13.659897700010333,0.13456775453986483,366.0349520769997,0.16034809001721442,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,50,5000,REST,3,13.875576499995077,0.08861193095996277,360.3453881719274,0.14285081999987598,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,50,5000,gRPC,3,8.390652700007195,0.08355149869971792,595.9011984843221,0.09100275999808219,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,100,10000,REST,1,25.929289899999276,0.09799929313991161,385.66424451138863,0.2579922800039639,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,100,10000,gRPC,1,17.460100500000408,0.17391926131995278,572.7343894727162,0.18895335500565125,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,100,10000,gRPC,2,17.154626100003952,0.17088180106010403,582.9331366189144,0.18443991500826087,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,100,10000,REST,2,26.091527400014456,0.1338239812000451,383.26617858310817,0.3001949900033651,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,100,10000,REST,3,26.13776039998629,0.25979359851996414,382.58824960401904,0.3366367849972448,100.0,0.0
+Large context response,"Large Context
+Response",stress,Stress mode,business,100,100,100,10000,gRPC,3,17.40359490000992,0.17334878452012198,574.593930590415,0.1898363450047327,100.0,0.0
